@@ -1,0 +1,570 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELORA | Fashion & Lifestyle</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar text-center">
+    Free shipping on orders above Rs. 5,000
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="#home">ELORA<span>.</span></a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#mainNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#categories">Categories</a></li>
+                <li class="nav-item"><a class="nav-link" href="#collection">Collection</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-icons">
+                <a href="#collection"><i class="bi bi-search"></i></a>
+                <a href="#contact"><i class="bi bi-person"></i></a>
+                <a href="#collection" class="cart-link">
+                    <i class="bi bi-bag"></i>
+                    <span id="cartCount">0</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6 hero-content">
+                <span class="small-heading">NEW SEASON COLLECTION 2027</span>
+                <h1>Style That Speaks <span>For You.</span></h1>
+                <p>Discover timeless fashion, beautiful essentials and everyday pieces designed to make you feel confident.</p>
+                <a href="#collection" class="main-btn">Explore Collection <i class="bi bi-arrow-right"></i></a>
+
+                <div class="hero-info">
+                    <div><h4>500+</h4><small>Products</small></div>
+                    <div><h4>10K+</h4><small>Happy Customers</small></div>
+                    <div><h4>100%</h4><small>Quality</small></div>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1000" alt="Fashion collection">
+                    <div class="floating-card">
+                        <i class="bi bi-stars"></i>
+                        <div><strong>New Arrivals</strong><small>Discover your style</small></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- BRANDS -->
+<section class="brands">
+    <div class="container">
+        <div class="row text-center">
+            <div class="col">MODERN</div>
+            <div class="col">ELEGANCE</div>
+            <div class="col">LIFESTYLE</div>
+            <div class="col">PREMIUM</div>
+            <div class="col">CLASSIC</div>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about-section section-padding" id="about">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+                <img class="about-image" src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=900" alt="Our store">
+            </div>
+            <div class="col-lg-6">
+                <span class="small-heading">OUR STORY</span>
+                <h2 class="section-title">Fashion Is More Than Just <span>Clothing.</span></h2>
+                <p>Welcome to ELORA, your destination for modern fashion and lifestyle essentials. We believe everyone deserves to express their personality through beautiful, comfortable and timeless products.</p>
+                <p>From everyday essentials to statement pieces, discover a collection made for your lifestyle.</p>
+                <a href="#categories" class="main-btn">Discover More <i class="bi bi-arrow-right"></i></a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="categories-section section-padding" id="categories">
+    <div class="container">
+        <div class="section-heading text-center">
+            <span class="small-heading">EXPLORE OUR WORLD</span>
+            <h2 class="section-title">Shop By <span>Categories</span></h2>
+            <p>Find everything you love in one place.</p>
+        </div>
+
+        <div class="row g-4 mt-3">
+            <div class="col-6 col-md-4 col-lg-3">
+                <a href="#collection" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=500" alt="Women">
+                    <h5>Women Fashion</h5>
+                </a>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+                <a href="#collection" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=500" alt="Men">
+                    <h5>Men Fashion</h5>
+                </a>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+                <a href="#collection" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=500" alt="Bags">
+                    <h5>Bags</h5>
+                </a>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+                <a href="#collection" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=500" alt="Shoes">
+                    <h5>Footwear</h5>
+                </a>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+                <a href="#collection" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500" alt="Watches">
+                    <h5>Watches</h5>
+                </a>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+                <a href="#collection" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=500" alt="Clothing">
+                    <h5>Clothing</h5>
+                </a>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+                <a href="#collection" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=500" alt="Beauty">
+                    <h5>Beauty</h5>
+                </a>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+                <a href="#collection" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=500" alt="Accessories">
+                    <h5>Accessories</h5>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- COLLECTION -->
+<section class="collection-section section-padding" id="collection">
+    <div class="container">
+        <div class="section-heading text-center">
+            <span class="small-heading">HANDPICKED FOR YOU</span>
+            <h2 class="section-title">Our Latest <span>Collection</span></h2>
+            <p>Explore our most loved products.</p>
+        </div>
+
+        <div class="filter-buttons text-center mt-4 mb-5">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="women">Women</button>
+            <button class="filter-btn" data-filter="men">Men</button>
+            <button class="filter-btn" data-filter="accessories">Accessories</button>
+        </div>
+
+        <div class="row g-4" id="productContainer">
+
+            <div class="col-6 col-lg-3 product-item" data-category="women">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=600" alt="Women's dress">
+                        <span class="product-tag">New</span>
+                        <button class="quick-add" onclick="addToCart('Elegant Women Dress', 4500)">Add to Bag +</button>
+                    </div>
+                    <div class="product-details">
+                        <small>Women Fashion</small>
+                        <h5>Elegant Women Dress</h5>
+                        <strong>Rs. 4,500</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3 product-item" data-category="men">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=600" alt="Men shirt">
+                        <button class="quick-add" onclick="addToCart('Premium Men Outfit', 3500)">Add to Bag +</button>
+                    </div>
+                    <div class="product-details">
+                        <small>Men Fashion</small>
+                        <h5>Premium Men Outfit</h5>
+                        <strong>Rs. 3,500</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3 product-item" data-category="accessories">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600" alt="Handbag">
+                        <span class="product-tag">Popular</span>
+                        <button class="quick-add" onclick="addToCart('Luxury Handbag', 5200)">Add to Bag +</button>
+                    </div>
+                    <div class="product-details">
+                        <small>Accessories</small>
+                        <h5>Luxury Handbag</h5>
+                        <strong>Rs. 5,200</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3 product-item" data-category="accessories">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600" alt="Watch">
+                        <button class="quick-add" onclick="addToCart('Classic Wrist Watch', 6500)">Add to Bag +</button>
+                    </div>
+                    <div class="product-details">
+                        <small>Accessories</small>
+                        <h5>Classic Wrist Watch</h5>
+                        <strong>Rs. 6,500</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3 product-item" data-category="women">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=600" alt="Women fashion">
+                        <button class="quick-add" onclick="addToCart('Casual Women Wear', 2800)">Add to Bag +</button>
+                    </div>
+                    <div class="product-details">
+                        <small>Women Fashion</small>
+                        <h5>Casual Women Wear</h5>
+                        <strong>Rs. 2,800</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3 product-item" data-category="men">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?w=600" alt="Men jacket">
+                        <button class="quick-add" onclick="addToCart('Modern Men Jacket', 5500)">Add to Bag +</button>
+                    </div>
+                    <div class="product-details">
+                        <small>Men Fashion</small>
+                        <h5>Modern Men Jacket</h5>
+                        <strong>Rs. 5,500</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3 product-item" data-category="accessories">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600" alt="Shoes">
+                        <button class="quick-add" onclick="addToCart('Premium Footwear', 4200)">Add to Bag +</button>
+                    </div>
+                    <div class="product-details">
+                        <small>Footwear</small>
+                        <h5>Premium Footwear</h5>
+                        <strong>Rs. 4,200</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3 product-item" data-category="accessories">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600" alt="Sunglasses">
+                        <button class="quick-add" onclick="addToCart('Stylish Sunglasses', 1800)">Add to Bag +</button>
+                    </div>
+                    <div class="product-details">
+                        <small>Accessories</small>
+                        <h5>Stylish Sunglasses</h5>
+                        <strong>Rs. 1,800</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3 product-item" data-category="women">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600" alt="Women's summer outfit" loading="lazy">
+                        <button class="quick-add" onclick="addToCart('Linen Summer Outfit', 3900)">Add to Bag +</button>
+                    </div>
+                    <div class="product-details">
+                        <small>Women Fashion</small>
+                        <h5>Linen Summer Outfit</h5>
+                        <strong>Rs. 3,900</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3 product-item" data-category="women">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?w=600" alt="Women's midi dress" loading="lazy">
+                        <button class="quick-add" onclick="addToCart('Classic Midi Dress', 4800)">Add to Bag +</button>
+                    </div>
+                    <div class="product-details">
+                        <small>Women Fashion</small>
+                        <h5>Classic Midi Dress</h5>
+                        <strong>Rs. 4,800</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3 product-item" data-category="women">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=600" alt="Women's casual clothing" loading="lazy">
+                        <button class="quick-add" onclick="addToCart('Everyday Casual Wear', 2900)">Add to Bag +</button>
+                    </div>
+                    <div class="product-details">
+                        <small>Women Fashion</small>
+                        <h5>Everyday Casual Wear</h5>
+                        <strong>Rs. 2,900</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3 product-item" data-category="women">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600" alt="Women's fashion look" loading="lazy">
+                        <button class="quick-add" onclick="addToCart('Modern Style Set', 5200)">Add to Bag +</button>
+                    </div>
+                    <div class="product-details">
+                        <small>Women Fashion</small>
+                        <h5>Modern Style Set</h5>
+                        <strong>Rs. 5,200</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3 product-item" data-category="men">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?w=600" alt="Men's casual shirt" loading="lazy">
+                        <button class="quick-add" onclick="addToCart('Everyday Casual Shirt', 3200)">Add to Bag +</button>
+                    </div>
+                    <div class="product-details">
+                        <small>Men Fashion</small>
+                        <h5>Everyday Casual Shirt</h5>
+                        <strong>Rs. 3,200</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3 product-item" data-category="men">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600" alt="Men's jacket" loading="lazy">
+                        <button class="quick-add" onclick="addToCart('Urban Denim Jacket', 5900)">Add to Bag +</button>
+                    </div>
+                    <div class="product-details">
+                        <small>Men Fashion</small>
+                        <h5>Urban Denim Jacket</h5>
+                        <strong>Rs. 5,900</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3 product-item" data-category="men">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=600" alt="Men's button-up shirt" loading="lazy">
+                        <button class="quick-add" onclick="addToCart('Premium Button-Up Shirt', 3500)">Add to Bag +</button>
+                    </div>
+                    <div class="product-details">
+                        <small>Men Fashion</small>
+                        <h5>Premium Button-Up Shirt</h5>
+                        <strong>Rs. 3,500</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3 product-item" data-category="men">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=600" alt="Men's formal outfit" loading="lazy">
+                        <button class="quick-add" onclick="addToCart('Smart Formal Outfit', 6400)">Add to Bag +</button>
+                    </div>
+                    <div class="product-details">
+                        <small>Men Fashion</small>
+                        <h5>Smart Formal Outfit</h5>
+                        <strong>Rs. 6,400</strong>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- PROMOTION -->
+<section class="promo-section">
+    <div class="container">
+        <div class="promo-content">
+            <span>LIMITED TIME OFFER</span>
+            <h2>Refresh Your Wardrobe</h2>
+            <p>Discover beautiful styles with exclusive seasonal offers.</p>
+            <a href="#collection" class="promo-btn">Shop Now <i class="bi bi-arrow-right"></i></a>
+        </div>
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features-section section-padding">
+    <div class="container">
+        <div class="row g-4 text-center">
+            <div class="col-md-3">
+                <i class="bi bi-truck feature-icon"></i>
+                <h5>Free Shipping</h5>
+                <p>On qualifying orders</p>
+            </div>
+            <div class="col-md-3">
+                <i class="bi bi-arrow-repeat feature-icon"></i>
+                <h5>Easy Returns</h5>
+                <p>Simple return process</p>
+            </div>
+            <div class="col-md-3">
+                <i class="bi bi-shield-check feature-icon"></i>
+                <h5>Secure Shopping</h5>
+                <p>Safe shopping experience</p>
+            </div>
+            <div class="col-md-3">
+                <i class="bi bi-headset feature-icon"></i>
+                <h5>24/7 Support</h5>
+                <p>We're here to help</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter-section">
+    <div class="container text-center">
+        <span class="small-heading">STAY CONNECTED</span>
+        <h2>Get Updates & Special Offers</h2>
+        <p>Subscribe to receive our latest collections and offers.</p>
+        <form id="newsletterForm" class="newsletter-form">
+            <input type="email" placeholder="Enter your email address" required>
+            <button type="submit">Subscribe</button>
+        </form>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section section-padding" id="contact">
+    <div class="container">
+        <div class="text-center section-heading">
+            <span class="small-heading">GET IN TOUCH</span>
+            <h2 class="section-title">We'd Love To <span>Hear From You</span></h2>
+        </div>
+
+        <div class="row justify-content-center mt-4">
+            <div class="col-lg-7">
+                <form id="contactForm" class="contact-form">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <input type="text" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="col-md-6">
+                            <input type="email" class="form-control" placeholder="Your Email" required>
+                        </div>
+                        <div class="col-12">
+                            <input type="text" class="form-control" placeholder="Subject" required>
+                        </div>
+                        <div class="col-12">
+                            <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <div class="col-12 text-center">
+                            <button class="main-btn" type="submit">Send Message <i class="bi bi-send"></i></button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-4">
+                <h2 class="footer-logo">ELORA<span>.</span></h2>
+                <p>Discover fashion that inspires confidence. Explore timeless styles and everyday essentials with ELORA.</p>
+                <div class="social-links">
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-twitter-x"></i></a>
+                    <a href="#"><i class="bi bi-pinterest"></i></a>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-2">
+                <h5>Quick Links</h5>
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#categories">Categories</a>
+                <a href="#collection">Shop</a>
+            </div>
+
+            <div class="col-6 col-lg-2">
+                <h5>Customer Care</h5>
+                <a href="#contact">Contact Us</a>
+                <a href="#contact">Shipping Policy</a>
+                <a href="#contact">Return Policy</a>
+                <a href="#contact">FAQs</a>
+            </div>
+
+            <div class="col-lg-4">
+                <h5>Contact Information</h5>
+                <p><i class="bi bi-geo-alt"></i>Azad Kashmir</p>
+                <p><i class="bi bi-envelope"></i>muhammadarslan76932@gmail.com</p>
+                <p><i class="bi bi-telephone"></i> +92 3485400726</p>
+            </div>
+        </div>
+
+        <hr>
+        <div class="copyright">
+            <p>© 2027 ELORA. All Rights Reserved.</p>
+            <p>Designed with style and passion.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- CART TOAST -->
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="cartToast" class="toast">
+        <div class="toast-body">
+            <i class="bi bi-check-circle-fill text-success"></i>
+            Product added to your shopping bag!
+        </div>
+    </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="index.js"></script>
+</body>
+</html>
